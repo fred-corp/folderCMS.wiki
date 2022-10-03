@@ -72,7 +72,7 @@ The `pages` folder contains all the pages of the website. You can see there is a
 The `<number>` is the position in the navbar, the `<name>` is the name of the page, and the `<float>` is the float of the page (right / none).  
 When float is set to `right`, the page will be displayed in the navbar on the right side *with the right most element being the one with the smallest number* (here "Page right" will be *before* "About" (see demo website)).
 
-You can see that some folder contains sub-folders. This is used to create sub-pages and drop-down menus in the navBar. This only goes one layer deep (ex. in the `website-examples/Demo`, `pages/02-Folder-none/03-Sub Folder-none` will be displayed in a nabber dropdown menu, but `pages/02-Folder-none/03-Sub Folder-none/01-Subpage 1-none/ and `pages/02-Folder-none/03-Sub Folder-none/02-Subpage 2-none` in  won't be displayed in the navbar (but are accessible via their URL (see [URL generation](https://github.com/fred-corp/folderCMS/wiki/URLs))).
+You can see that some folder contains sub-folders. This is used to create sub-pages and drop-down menus in the navBar. This only goes one layer deep (ex. in the `website-examples/Demo`, `pages/02-Folder-none/03-Sub Folder-none` will be displayed in a nabber dropdown menu, but `pages/02-Folder-none/03-Sub Folder-none/01-Subpage 1-none/ and `pages/02-Folder-none/03-Sub Folder-none/02-Subpage 2-none` in  won't be displayed in the navbar (but are accessible via their URL (see [URL generation](https://github.com/fred-corp/folderCMS/wiki/URLs)))).
 
 Each folder has a `page.md` file. This is the file that will be displayed when the user accesses the page.
 
