@@ -1,3 +1,3 @@
-# Welcome to the folderCMS wiki!
+Welcome to the folderCMS wiki!
 
 * TODO : Add page links
