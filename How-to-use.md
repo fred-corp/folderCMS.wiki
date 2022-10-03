@@ -2,7 +2,7 @@ This repo contains a example websites (in ```website-examplse```) with working s
 
 To create your website, you'll have to modify ```server-config.json``` and create a website directory with the exlained folder structure.
 
-# ```server-config.json```
+## ```server-config.json```
 
 The ```server-config.json``` file contains the following settings :
 
