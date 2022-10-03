@@ -11,7 +11,7 @@ The ```server-config.json``` file contains the following settings :
 * websiteDir : The directory with the website's folder structure (Default : "website-example")  
 * refreshURL : The URL you'll have to access to update the Look-Up tables, should be something only you know, like a ling string (for example a UUID) (Default : "your-own-URL-wich-should-be-a-UUID")  
 
-### Folder structure
+## Folder structure
 
 The whole point of FolderCMS is to arrange your website's pages inside of folers the way you would like them to be displayed and accessed online.
 
@@ -66,7 +66,7 @@ website
     └── page.md
 ```
 
-## ```pages```
+### ```pages```
 
 The ```pages``` folder contains all the pages of the website. You can see there is a ```<number>-<name>-<float>``` naming scheme for the folders. This is used to sort the pages in the navbar.  
 The ```<number>``` is the position in the navbar, the ```<name>``` is the name of the page, and the ```<float>``` is the float of the page (right / none).  
@@ -76,23 +76,23 @@ You can see that some folder contains sub-folders. This is used to create sub-pa
 
 Each folder has a ```page.md``` file. This is the file that will be displayed when the user accesses the page.
 
-## ```footer```
+### ```footer```
 
 The ```footer``` folder contains the footer of the website. It is divided in three parts : ```left.md```, ```middle.md``` and ```right.md```.  
 The content of each file will be displayed in the corresponding part of the footer, and the footer will be displayed on every page.
 
-## ```404```
+### ```404```
 
 The ```404``` folder contains the page that will be displayed when the user tries to access a page that doesn't exist.
 
-## ```files```
+### ```files```
 
 The ```files``` folder contains files that can be downloaded by the user (**not yet tested** and not used in demo)
 
-## ```images```
+### ```images```
 
 The ```images``` folder contains images that can be displayed in the markdown pages. The homepage of the demo website uses the ```favicon.ico``` file.
 
-## ```title```
+### ```title```
 
 The ```title``` folder contains the markdown file for the website title.
