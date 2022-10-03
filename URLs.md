@@ -1,7 +1,7 @@
 Page URLs are generated based on their location in the `website/pages` directory.
 
 Because folder names must follow the `<Number>-<Name>-<float>/page.md` convention, the corresponding page will have an URL consisting of its parents directories name : `/<Name>`  
-For a page inside of `<Number>-<Name 1>-<float>/<Number>-<Name 2>-<float>/page.md`, its URL will be `/<Name 1>/<Name 2>`
+For a page at `<Number>-<Name 1>-<float>/<Number>-<Name 2>-<float>/page.md`, its URL will be `/<Name 1>/<Name 2>`
 
 > Note : Directory names can have spaces, as they'll be replaced in the URL by an underscore
 > ex. : `06-About Me-none/page.md` will have the `/About_Me` URL.
