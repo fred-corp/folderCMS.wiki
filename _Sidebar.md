@@ -9,3 +9,4 @@
   * [`config/server-config.json`](https://github.com/fred-corp/folderCMS/wiki/How-to-use#configserver-configjson)
   * [`website` Folder structure](https://github.com/fred-corp/folderCMS/wiki/How-to-use#folder-structure)
 * [URLs](https://github.com/fred-corp/folderCMS/wiki/URLs)
+* [Themes](https://github.com/fred-corp/folderCMS/wiki/Themes)
