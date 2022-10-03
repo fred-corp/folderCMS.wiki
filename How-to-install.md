@@ -8,8 +8,6 @@ FolderCMS was written in Javascript and runs with NodeJS. First, clone this repo
 git clone https://github.com/fred-corp/folderCMS
 
 cd folderCMS
-
-npm install
 ```
 
 Then, add your webpages in the ```website``` folder. You can find example websites in the ```website-examples``` folder.
@@ -19,8 +17,18 @@ Then, add your webpages in the ```website``` folder. You can find example websit
 Launch the server with NodeJS !
 
 ``` zsh
+npm install
+
 node server.js
 ```
+
+> Note : Alternatively, you can use ```npm ci``` to install dependencies from the lock file.
+>
+> ``` zsh
+> npm ci
+>
+> node server.js
+> ```
 
 ## Run with Docker
 
