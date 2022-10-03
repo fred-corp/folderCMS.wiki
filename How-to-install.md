@@ -10,7 +10,8 @@ git clone https://github.com/fred-corp/folderCMS
 cd folderCMS
 ```
 
-Then, add your webpages in the ```website``` folder. You can find example websites in the ```website-examples``` folder.
+Then, create a `website` folder at the root of `folderCMS` and add your webpages in side it. You can find example websites in the `website-examples` folder.
+. You can find example websites in the ```website-examples``` folder.
 
 ## Run with Node.JS
 
