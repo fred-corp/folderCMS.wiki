@@ -7,8 +7,7 @@ To create your website, you'll have to modify `server-config.json` and create a 
 The `server-config.json` file in the `config` contains the following settings :
 
 * siteTitle : The name of the website (Default : "folderCMS")  
-* theme : The theme to use (Default : "default")  
-* websiteDir : The directory with the website's folder structure (Default : "website-example")  
+* theme : The theme to use (Default : "default").  
 * refreshURL : The URL you'll have to access to update the Look-Up tables, should be something only you know, like a ling string (for example a UUID) (Default : "your-own-URL-wich-should-be-a-UUID")  
 
 ## Folder structure
